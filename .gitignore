@@ -1,0 +1,15 @@
+venv/
+catboost_info/
+__pycache__/
+*.pyc
+
+train.csv
+test.csv
+sample_submission.csv
+
+submission*.csv
+oof_predictions.csv
+test_probabilities.csv
+threshold_search.csv
+
+ter.py
